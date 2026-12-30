@@ -27,3 +27,5 @@ event registration and participation records.
   ## Branching Strategy
   - main: Stable Project code
   - feature/*: Individual features development
+# Student Activity Management System
+##Project Description
