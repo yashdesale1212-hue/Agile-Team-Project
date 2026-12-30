@@ -1,2 +1,2 @@
-# Agile-Team-Project
-Mini project for Agile practical
+# Student Activity Management System
+##Project Description
